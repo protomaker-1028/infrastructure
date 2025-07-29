@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  postgres:
+    image: bitnami/postgresql:17.5.0
+    container_name: postgres
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 9h#n9XwPEqf!TC3TAYfJ
+    volumes:
+      - data:/var/lib/postgresql/data
+      # - ./master_conf:/etc/postgresql/conf.d
+      # - ./pg_hba.conf:/var/lib/postgresql/data/pg_hba.conf
+    ports:
+      - "5432:5432"
+volumes:
+  data:
