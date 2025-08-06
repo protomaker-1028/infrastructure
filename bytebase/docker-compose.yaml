@@ -1,0 +1,10 @@
+version: "3.3"
+services:
+  bytebase:
+    image: bytebase/bytebase:latest # Or a specific version
+    network_mode: host # Use host networking for simplicity
+    volumes:
+      - ./data:/var/opt/bytebase # Mount a local volume for data persistence
+    # environment:
+    #   - publish=50001 # Set the port Bytebase listens on
+    command: ["--port", "50001"] # Override the default port if necessary
