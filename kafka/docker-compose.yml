@@ -14,7 +14,7 @@ services:
       - KAFKA_CFG_CONTROLLER_LISTENER_NAMES=CONTROLLER
       - KAFKA_CFG_AUTO_CREATE_TOPICS_ENABLE=true
     volumes:
-      - ./data:/bitnami/kafka
+      - kafka_data:/bitnami/kafka
     ports:
       - "9092:9092"
 
@@ -26,10 +26,9 @@ services:
     environment:
       DYNAMIC_CONFIG_ENABLED: true
       KAFKA_CLUSTERS_0_NAME: "kafka-cluster"
-      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9094`
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9094
     depends_on:
       - kafka
 
 volumes:
   kafka_data:
-    driver: local
