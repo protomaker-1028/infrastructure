@@ -1,0 +1,17 @@
+version: "3.8" # Specify the Docker Compose file format version
+
+services:
+  redis:
+    image: redis:latest # Use the official Redis Docker image
+    container_name: redis # Optional: Assign a custom name to the container
+    ports:
+      - "6379:6379" # Map host port 6379 to container port 6379
+    volumes:
+      - redis_data:/data # Mount a named volume for data persistence
+    environment:
+      # Optional: Set a password for Redis (replace 'your_redis_password' with a strong password)
+      - REDIS_PASSWORD=p@ss0wrd
+      # Optional: Disable specific commands for security
+      # - REDIS_DISABLE_COMMANDS=FLUSHDB,FLUSHALL
+volumes:
+  redis_data: # Define the named volume for Redis data persistence
