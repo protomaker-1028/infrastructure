@@ -30,7 +30,6 @@ Configure Base Backup
 
 ```
 /opt/bitnami/postgresql/bin/pg_basebackup -h 100.99.156.118 -D /var/lib/postgresql/data -U postgres -v -P --wal-method=stream
-
 ```
 
 Modify `postgresql.cong`
