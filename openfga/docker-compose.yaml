@@ -5,12 +5,12 @@ networks:
 
 services:
   migrate:
-    image: openfga/openfga:latest
+    image: openfga/openfga:1.8.10
     container_name: migrate
     command: migrate
     environment:
       - OPENFGA_DATASTORE_ENGINE=postgres
-      - OPENFGA_DATASTORE_URI=postgres://postgres:p@ssw0rd@host.docker.internal:5432/postgres?sslmode=disable
+      - OPENFGA_DATASTORE_URI=${OPENFGA_DATASTORE_URI}
     networks:
       - openfga
 
@@ -18,11 +18,11 @@ services:
     depends_on:
       migrate:
         condition: service_completed_successfully
-    image: openfga/openfga:latest
+    image: openfga/openfga:1.8.10
     container_name: openfga
     environment:
       - OPENFGA_DATASTORE_ENGINE=postgres
-      - OPENFGA_DATASTORE_URI=postgres://postgres:p@ssw0rd@host.docker.internal:5432/postgres?sslmode=disable
+      - OPENFGA_DATASTORE_URI=${OPENFGA_DATASTORE_URI}
       - OPENFGA_LOG_FORMAT=json
     command: run
     networks:
