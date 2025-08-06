@@ -14,12 +14,7 @@ services:
       - NIFI_WEB_HTTPS_PORT=8443
     volumes:
       # sudo mkdir nifi && sudo chown -R 1000:1000 nifi
-      - nifi_data/database_repository:/opt/nifi/nifi-current/database_repository
-      - nifi_data/flowfile_repository:/opt/nifi/nifi-current/flowfile_repository
-      - nifi_data/content_repository:/opt/nifi/nifi-current/content_repository
-      - nifi_data/provenance_repository:/opt/nifi/nifi-current/provenance_repository
-      - nifi_data/state:/opt/nifi/nifi-current/state
-      - nifi_data/logs:/opt/nifi/nifi-current/logs
+      - nifi_data:/opt/nifi/nifi-current
       - "./postgresql-42.6.0.jar:/lib/postgresql-42.6.0.jar" 
     extra_hosts:
       - "host.docker.internal:host-gateway"
@@ -31,8 +26,7 @@ services:
     ports:
       - 18080:18080/tcp
     volumes:
-      - nifi_registry_data/database:/opt/nifi-registry/nifi-registry-current/database
-      - nifi_registry_data/flow_storage:/opt/nifi-registry/nifi-registry-current/flow_storage
+      - nifi_registry_data:/opt/nifi-registry/nifi-registry-current
   
 volumes:
   nifi_data:
