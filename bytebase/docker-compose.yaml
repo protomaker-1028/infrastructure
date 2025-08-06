@@ -1,10 +1,16 @@
 version: "3.3"
 services:
   bytebase:
-    image: bytebase/bytebase:latest # Or a specific version
-    network_mode: host # Use host networking for simplicity
+    image: bytebase/bytebase:latest # Or a specific version, e.g., bytebase/bytebase:1.14.0
+    container_name: bytebase
+    ports:
+      - "9091:8080" # Map host port 9091 to container port 8080
     volumes:
-      - ./data:/var/opt/bytebase # Mount a local volume for data persistence
-    # environment:
-    #   - publish=50001 # Set the port Bytebase listens on
-    command: ["--port", "50001"] # Override the default port if necessary
+      - by_data:/var/opt/bytebase # Persist Bytebase data in a local 'data' directory
+    environment:
+      BB_PG_URL: ${BB_PG_URL}
+      BB_DATA_DIR: "/var/opt/bytebase" # Default data directory
+    restart: always
+
+volumes:
+  by_data:
