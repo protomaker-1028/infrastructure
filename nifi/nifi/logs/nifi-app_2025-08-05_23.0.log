@@ -1,0 +1,71 @@
+2025-08-05 23:00:20,203 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.kafka.clients.FetchSessionHandler [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Error sending fetch request (sessionId=820876358, epoch=47) to node 0:
+org.apache.kafka.common.errors.DisconnectException: null
+2025-08-05 23:00:20,330 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Group coordinator kafka:9094 (id: 2147483647 rack: null) is unavailable or invalid, will attempt rediscovery
+2025-08-05 23:00:20,574 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:00:20,583 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Member consumer-data-transformer-cg-1-885997f9-9d59-4b14-b0a1-79c55da316b6 sending LeaveGroup request to coordinator kafka:9094 (id: 2147483647 rack: null) due to consumer poll timeout has expired. This means the time between subsequent calls to poll() was longer than the configured max.poll.interval.ms, which typically implies that the poll loop is spending too much time processing messages. You can address this either by increasing max.poll.interval.ms or by reducing the maximum size of batches returned in poll() with max.poll.records.
+2025-08-05 23:00:20,590 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:00:21,076 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Giving away all assigned partitions as lost since generation has been reset,indicating that consumer is no longer part of the group
+2025-08-05 23:00:21,085 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Lost previously assigned partitions 860907bc-e41b-45b2-af89-bab0374a6c4b-0
+2025-08-05 23:00:21,102 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] (Re-)joining group
+2025-08-05 23:00:23,144 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] (Re-)joining group
+2025-08-05 23:00:26,188 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Successfully joined group with generation Generation{generationId=65, memberId='consumer-data-transformer-cg-1-8a6ed982-0128-4886-be30-83681d688fdc', protocol='range'}
+2025-08-05 23:00:26,189 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Finished assignment for group at generation 65: {consumer-data-transformer-cg-1-8a6ed982-0128-4886-be30-83681d688fdc=Assignment(partitions=[860907bc-e41b-45b2-af89-bab0374a6c4b-0])}
+2025-08-05 23:00:26,192 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Successfully synced group in generation Generation{generationId=65, memberId='consumer-data-transformer-cg-1-8a6ed982-0128-4886-be30-83681d688fdc', protocol='range'}
+2025-08-05 23:00:26,193 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Notifying assignor about the new Assignment(partitions=[860907bc-e41b-45b2-af89-bab0374a6c4b-0])
+2025-08-05 23:00:26,194 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Adding newly assigned partitions: 860907bc-e41b-45b2-af89-bab0374a6c4b-0
+2025-08-05 23:00:26,196 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Setting offset for partition 860907bc-e41b-45b2-af89-bab0374a6c4b-0 to the committed offset FetchPosition{offset=54, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka:9094 (id: 0 rack: null)], epoch=0}}
+2025-08-05 23:00:34,236 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-05 23:00:34,240 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-05 23:00:45,802 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2025-08-05 23:00:45,807 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 367.49 GB, bytes free = 92.94 GB, capacity = 460.43 GB
+2025-08-05 23:42:34,375 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Group coordinator kafka:9094 (id: 2147483647 rack: null) is unavailable or invalid, will attempt rediscovery
+2025-08-05 23:42:34,381 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:34,384 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Group coordinator kafka:9094 (id: 2147483647 rack: null) is unavailable or invalid, will attempt rediscovery
+2025-08-05 23:42:34,894 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:34,903 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:35,007 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:35,111 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:35,213 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:35,317 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-05 23:42:38,447 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-05 23:42:38,450 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-05 23:42:43,495 ERROR [Timer-Driven Process Thread-5] o.a.nifi.groups.StandardProcessGroup Failed to synchronize StandardProcessGroup[identifier=d87bb425-0196-1000-73d0-bbc3af50c497,name=860907bc-e41b-45b2-af89-bab0374a6c4b] with Flow Registry because could not retrieve version 19 of flow with identifier 3353b581-1353-45c3-b3b2-6e3ec0266e61 in bucket cb1658a5-7459-4031-8e5c-7839ac3e2d97
+org.apache.nifi.registry.flow.FlowRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:240)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.lambda$getFlowContents$6(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.execute(StandardFlowRegistryClientNode.java:289)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.getFlowContents(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.groups.StandardProcessGroup.synchronizeWithFlowRegistry(StandardProcessGroup.java:3873)
+	at org.apache.nifi.controller.FlowController$6.run(FlowController.java:974)
+	at org.apache.nifi.engine.FlowEngine$2.run(FlowEngine.java:110)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.apache.nifi.registry.client.NiFiRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:117)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.get(JerseyFlowSnapshotClient.java:103)
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:232)
+	... 12 common frames omitted
+Caused by: javax.ws.rs.NotFoundException: HTTP 404 Not Found
+	at org.glassfish.jersey.client.JerseyInvocation.convertToException(JerseyInvocation.java:948)
+	at org.glassfish.jersey.client.JerseyInvocation.translate(JerseyInvocation.java:755)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:675)
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:697)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:691)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:691)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:674)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:422)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:318)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.lambda$get$1(JerseyFlowSnapshotClient.java:110)
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:103)
+	... 14 common frames omitted
+2025-08-05 23:42:51,139 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@67c2ff5d checkpointed with 1360 Records and 0 Swap Files in 172 milliseconds (Stop-the-world time = 95 milliseconds, Clear Edit Logs time = 50 millis), max Transaction ID 5074
+2025-08-05 23:42:58,452 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-05 23:42:58,454 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds

@@ -1,0 +1,293 @@
+2024-07-23 05:06:01,721 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Group coordinator kafka1:19092 (id: 2147483646 rack: null) is unavailable or invalid, will attempt rediscovery
+2024-07-23 05:06:01,843 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:06:01,856 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Member consumer-group-1-1-0851fca7-0e8d-4121-881b-99351b9313c7 sending LeaveGroup request to coordinator kafka1:19092 (id: 2147483646 rack: null) due to consumer poll timeout has expired. This means the time between subsequent calls to poll() was longer than the configured max.poll.interval.ms, which typically implies that the poll loop is spending too much time processing messages. You can address this either by increasing max.poll.interval.ms or by reducing the maximum size of batches returned in poll() with max.poll.records.
+2024-07-23 05:06:01,963 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Giving away all assigned partitions as lost since generation has been reset,indicating that consumer is no longer part of the group
+2024-07-23 05:06:01,964 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Lost previously assigned partitions 244372cc-5400-435b-904e-c74406f05f2e-0
+2024-07-23 05:06:01,965 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] (Re-)joining group
+2024-07-23 05:06:01,968 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] (Re-)joining group
+2024-07-23 05:06:05,001 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Successfully joined group with generation Generation{generationId=161, memberId='consumer-group-1-1-efd22faf-f8c7-4b4a-a607-6563f6a72fb0', protocol='range'}
+2024-07-23 05:06:05,013 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Finished assignment for group at generation 161: {consumer-group-1-1-efd22faf-f8c7-4b4a-a607-6563f6a72fb0=Assignment(partitions=[244372cc-5400-435b-904e-c74406f05f2e-0])}
+2024-07-23 05:06:05,118 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Successfully synced group in generation Generation{generationId=161, memberId='consumer-group-1-1-efd22faf-f8c7-4b4a-a607-6563f6a72fb0', protocol='range'}
+2024-07-23 05:06:06,017 INFO [Timer-Driven Process Thread-4] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Notifying assignor about the new Assignment(partitions=[244372cc-5400-435b-904e-c74406f05f2e-0])
+2024-07-23 05:06:06,020 INFO [Timer-Driven Process Thread-4] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Adding newly assigned partitions: 244372cc-5400-435b-904e-c74406f05f2e-0
+2024-07-23 05:06:06,023 INFO [Timer-Driven Process Thread-4] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Setting offset for partition 244372cc-5400-435b-904e-c74406f05f2e-0 to the committed offset FetchPosition{offset=95, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka1:19092 (id: 1 rack: null)], epoch=0}}
+2024-07-23 05:06:07,383 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:06:07,389 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:06:26,468 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 182 milliseconds (Stop-the-world time = 115 milliseconds, Clear Edit Logs time = 50 millis), max Transaction ID 4416
+2024-07-23 05:06:27,394 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:06:27,398 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:20:29,434 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.kafka.clients.FetchSessionHandler [Consumer clientId=consumer-group-1-1, groupId=group-1] Error sending fetch request (sessionId=398575497, epoch=50) to node 1:
+org.apache.kafka.common.errors.DisconnectException: null
+2024-07-23 05:20:29,435 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Group coordinator kafka1:19092 (id: 2147483646 rack: null) is unavailable or invalid, will attempt rediscovery
+2024-07-23 05:20:29,789 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:20:29,793 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Member consumer-group-1-1-efd22faf-f8c7-4b4a-a607-6563f6a72fb0 sending LeaveGroup request to coordinator kafka1:19092 (id: 2147483646 rack: null) due to consumer poll timeout has expired. This means the time between subsequent calls to poll() was longer than the configured max.poll.interval.ms, which typically implies that the poll loop is spending too much time processing messages. You can address this either by increasing max.poll.interval.ms or by reducing the maximum size of batches returned in poll() with max.poll.records.
+2024-07-23 05:20:29,794 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:20:30,048 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Giving away all assigned partitions as lost since generation has been reset,indicating that consumer is no longer part of the group
+2024-07-23 05:20:30,051 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Lost previously assigned partitions 244372cc-5400-435b-904e-c74406f05f2e-0
+2024-07-23 05:20:30,055 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] (Re-)joining group
+2024-07-23 05:20:30,057 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:20:31,069 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] (Re-)joining group
+2024-07-23 05:20:34,099 INFO [Timer-Driven Process Thread-7] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Successfully joined group with generation Generation{generationId=163, memberId='consumer-group-1-1-f812f20c-e812-4947-b735-9c795bcba7ce', protocol='range'}
+2024-07-23 05:20:34,102 INFO [Timer-Driven Process Thread-7] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Finished assignment for group at generation 163: {consumer-group-1-1-f812f20c-e812-4947-b735-9c795bcba7ce=Assignment(partitions=[244372cc-5400-435b-904e-c74406f05f2e-0])}
+2024-07-23 05:20:34,209 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Successfully synced group in generation Generation{generationId=163, memberId='consumer-group-1-1-f812f20c-e812-4947-b735-9c795bcba7ce', protocol='range'}
+2024-07-23 05:20:35,110 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Notifying assignor about the new Assignment(partitions=[244372cc-5400-435b-904e-c74406f05f2e-0])
+2024-07-23 05:20:35,117 INFO [Timer-Driven Process Thread-3] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Adding newly assigned partitions: 244372cc-5400-435b-904e-c74406f05f2e-0
+2024-07-23 05:20:36,132 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Setting offset for partition 244372cc-5400-435b-904e-c74406f05f2e-0 to the committed offset FetchPosition{offset=95, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka1:19092 (id: 1 rack: null)], epoch=0}}
+2024-07-23 05:20:45,103 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:20:45,105 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:20:50,423 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:20:50,424 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.63 GB, bytes free = 114.8 GB, capacity = 460.43 GB
+2024-07-23 05:30:15,691 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Group coordinator kafka1:19092 (id: 2147483646 rack: null) is unavailable or invalid, will attempt rediscovery
+2024-07-23 05:30:15,718 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:15,721 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Group coordinator kafka1:19092 (id: 2147483646 rack: null) is unavailable or invalid, will attempt rediscovery
+2024-07-23 05:30:15,723 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:15,725 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:15,726 INFO [Timer-Driven Process Thread-8] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Group coordinator kafka1:19092 (id: 2147483646 rack: null) is unavailable or invalid, will attempt rediscovery
+2024-07-23 05:30:16,330 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:16,333 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:16,436 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:16,546 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:16,656 INFO [kafka-coordinator-heartbeat-thread | group-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:16,734 INFO [Timer-Driven Process Thread-5] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-group-1-1, groupId=group-1] Discovered group coordinator kafka1:19092 (id: 2147483646 rack: null)
+2024-07-23 05:30:21,410 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:30:21,412 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:30:41,415 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:30:41,420 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:31:01,431 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:31:01,435 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:31:08,286 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:31:08,288 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.58 GB, bytes free = 114.85 GB, capacity = 460.43 GB
+2024-07-23 05:31:21,434 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:31:21,440 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:31:40,640 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 162 milliseconds (Stop-the-world time = 87 milliseconds, Clear Edit Logs time = 53 millis), max Transaction ID 4416
+2024-07-23 05:31:41,443 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:31:41,449 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:32:01,450 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:32:01,455 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:32:09,200 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:32:09,202 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.58 GB, bytes free = 114.85 GB, capacity = 460.43 GB
+2024-07-23 05:32:21,466 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:32:21,484 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:32:41,498 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:32:41,501 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:33:01,517 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:33:01,530 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:33:10,224 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:33:10,228 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.6 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:33:21,529 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:33:21,536 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:33:40,865 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 209 milliseconds (Stop-the-world time = 106 milliseconds, Clear Edit Logs time = 62 millis), max Transaction ID 4416
+2024-07-23 05:33:41,539 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:33:41,545 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:34:01,553 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:34:01,570 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:34:11,193 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:34:11,195 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.59 GB, bytes free = 114.84 GB, capacity = 460.43 GB
+2024-07-23 05:34:21,572 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:34:21,582 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:34:41,587 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:34:41,592 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:35:01,595 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:35:01,606 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:35:12,294 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:35:12,297 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.6 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:35:21,621 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:35:21,625 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:35:41,008 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 139 milliseconds (Stop-the-world time = 63 milliseconds, Clear Edit Logs time = 49 millis), max Transaction ID 4416
+2024-07-23 05:35:41,626 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:35:41,629 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:36:01,639 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:36:01,647 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:36:13,267 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:36:13,270 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.61 GB, bytes free = 114.82 GB, capacity = 460.43 GB
+2024-07-23 05:36:21,656 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:36:21,671 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:36:41,676 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:36:41,681 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:37:01,676 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:37:01,688 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:37:14,130 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:37:14,172 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.61 GB, bytes free = 114.82 GB, capacity = 460.43 GB
+2024-07-23 05:37:21,693 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:37:21,702 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:37:41,145 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 133 milliseconds (Stop-the-world time = 62 milliseconds, Clear Edit Logs time = 51 millis), max Transaction ID 4416
+2024-07-23 05:37:41,714 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:37:41,716 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:38:01,718 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:38:01,735 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:38:15,119 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:38:15,126 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.6 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:38:21,736 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:38:21,744 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:38:41,746 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:38:41,750 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:39:01,771 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:39:01,774 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:39:16,011 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:39:16,013 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.6 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:39:21,756 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:39:21,760 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:39:41,313 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 164 milliseconds (Stop-the-world time = 91 milliseconds, Clear Edit Logs time = 53 millis), max Transaction ID 4416
+2024-07-23 05:39:41,766 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:39:41,771 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:40:01,776 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:40:01,793 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:40:16,911 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:40:16,916 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.6 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:40:21,802 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:40:21,810 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:40:41,812 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:40:41,815 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:41:01,816 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:41:01,820 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:41:17,851 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:41:17,855 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.61 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:41:21,820 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:41:21,824 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:41:41,445 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 129 milliseconds (Stop-the-world time = 67 milliseconds, Clear Edit Logs time = 46 millis), max Transaction ID 4416
+2024-07-23 05:41:41,825 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:41:41,828 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:42:01,832 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:42:01,836 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:42:18,863 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:42:18,866 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.6 GB, bytes free = 114.83 GB, capacity = 460.43 GB
+2024-07-23 05:42:21,837 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:42:21,840 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:42:41,842 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:42:41,849 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:43:01,867 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:43:01,872 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:43:19,776 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:43:19,778 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.61 GB, bytes free = 114.82 GB, capacity = 460.43 GB
+2024-07-23 05:43:21,855 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:43:21,862 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:43:41,592 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 144 milliseconds (Stop-the-world time = 63 milliseconds, Clear Edit Logs time = 61 millis), max Transaction ID 4416
+2024-07-23 05:43:41,865 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:43:41,868 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:44:01,871 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:44:01,877 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:44:20,761 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:44:20,765 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.59 GB, bytes free = 114.84 GB, capacity = 460.43 GB
+2024-07-23 05:44:21,876 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:44:21,884 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:44:41,886 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:44:41,896 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:45:01,899 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:45:01,906 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:45:21,755 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:45:21,757 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.59 GB, bytes free = 114.84 GB, capacity = 460.43 GB
+2024-07-23 05:45:21,904 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:45:21,905 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:45:41,723 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 131 milliseconds (Stop-the-world time = 64 milliseconds, Clear Edit Logs time = 50 millis), max Transaction ID 4416
+2024-07-23 05:45:41,907 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:45:41,908 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:46:01,914 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:46:01,921 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:46:21,921 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:46:21,924 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:46:22,949 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:46:22,950 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:46:41,925 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:46:41,941 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:47:01,950 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:47:01,952 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:47:21,941 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:47:21,948 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:47:23,874 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:47:23,875 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:47:41,875 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 153 milliseconds (Stop-the-world time = 82 milliseconds, Clear Edit Logs time = 47 millis), max Transaction ID 4416
+2024-07-23 05:47:41,950 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:47:41,951 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:48:01,954 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:48:01,963 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:48:21,957 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:48:21,964 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:48:24,779 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:48:24,783 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:48:41,967 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:48:41,975 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:49:01,979 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:49:01,995 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:49:21,997 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:49:22,017 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:49:25,976 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:49:25,980 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:49:42,019 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:49:42,023 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:49:42,030 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 161 milliseconds (Stop-the-world time = 90 milliseconds, Clear Edit Logs time = 50 millis), max Transaction ID 4416
+2024-07-23 05:50:02,025 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:50:02,029 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:50:22,031 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:50:22,041 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:50:27,060 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:50:27,064 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:50:42,043 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:50:42,051 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:51:02,052 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:51:02,060 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:51:22,064 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:51:22,065 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:51:28,039 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:51:28,042 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:51:42,067 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:51:42,071 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:51:42,201 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 166 milliseconds (Stop-the-world time = 82 milliseconds, Clear Edit Logs time = 60 millis), max Transaction ID 4416
+2024-07-23 05:52:02,071 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:52:02,074 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:52:22,075 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:52:22,085 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:52:29,134 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:52:29,137 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.63 GB, bytes free = 114.8 GB, capacity = 460.43 GB
+2024-07-23 05:52:42,087 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:52:42,093 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:53:02,108 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:53:02,131 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:53:22,124 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:53:22,138 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:53:30,146 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:53:30,147 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.62 GB, bytes free = 114.81 GB, capacity = 460.43 GB
+2024-07-23 05:53:42,141 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:53:42,149 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:53:42,385 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 184 milliseconds (Stop-the-world time = 92 milliseconds, Clear Edit Logs time = 67 millis), max Transaction ID 4416
+2024-07-23 05:54:02,153 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:54:02,161 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:54:22,171 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:54:22,179 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:54:31,023 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:54:31,026 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.65 GB, bytes free = 114.78 GB, capacity = 460.43 GB
+2024-07-23 05:54:42,181 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:54:42,205 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:55:02,204 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:55:02,209 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:55:22,212 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:55:22,214 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:55:31,902 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:55:31,904 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.65 GB, bytes free = 114.78 GB, capacity = 460.43 GB
+2024-07-23 05:55:42,216 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:55:42,224 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:55:42,575 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 184 milliseconds (Stop-the-world time = 85 milliseconds, Clear Edit Logs time = 65 millis), max Transaction ID 4416
+2024-07-23 05:56:02,229 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:56:02,240 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:56:22,246 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:56:22,260 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:56:32,797 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:56:32,802 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.66 GB, bytes free = 114.78 GB, capacity = 460.43 GB
+2024-07-23 05:56:42,271 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:56:42,280 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:57:02,281 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:57:02,296 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:57:22,300 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:57:22,314 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:57:33,727 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:57:33,734 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.66 GB, bytes free = 114.78 GB, capacity = 460.43 GB
+2024-07-23 05:57:42,317 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:57:42,325 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:57:42,726 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@4c954b79 checkpointed with 1319 Records and 0 Swap Files in 149 milliseconds (Stop-the-world time = 74 milliseconds, Clear Edit Logs time = 56 millis), max Transaction ID 4416
+2024-07-23 05:58:02,327 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:58:02,340 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:58:22,345 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:58:22,352 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2024-07-23 05:58:34,647 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2024-07-23 05:58:34,651 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 345.66 GB, bytes free = 114.77 GB, capacity = 460.43 GB
+2024-07-23 05:58:42,353 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2024-07-23 05:58:42,376 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds

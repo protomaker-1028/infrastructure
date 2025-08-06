@@ -1,0 +1,41 @@
+version: "3"
+
+services:
+  nifi:
+    image: apache/nifi:1.26.0
+    container_name: nifi-service
+    restart: always
+    ports:
+      - 8443:8443/tcp
+    env_file: .env
+    environment:
+      - SINGLE_USER_CREDENTIALS_USERNAME=admin
+      - SINGLE_USER_CREDENTIALS_PASSWORD=Varadise888*
+      - NIFI_WEB_HTTPS_PORT=8443
+    volumes:
+      # sudo mkdir nifi && sudo chown -R 1000:1000 nifi
+      - "./postgresql-42.6.0.jar:/lib/postgresql-42.6.0.jar" 
+      - nifi_data/database_repository:/opt/nifi/nifi-current/database_repository
+      - nifi_data/flowfile_repository:/opt/nifi/nifi-current/flowfile_repository
+      - nifi_data/content_repository:/opt/nifi/nifi-current/content_repository
+      - nifi_data/provenance_repository:/opt/nifi/nifi-current/provenance_repository
+      - nifi_data/state:/opt/nifi/nifi-current/state
+      - nifi_data/logs:/opt/nifi/nifi-current/logs
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  nifi-registry:
+    image: apache/nifi-registry:2.0.0-M3
+    container_name: nifi-registry-service
+    restart: always
+    ports:
+      - 18080:18080/tcp
+    volumes:
+      - nifi_registry_data/database:/opt/nifi-registry/nifi-registry-current/database
+      - nifi_registry_data/flow_storage:/opt/nifi-registry/nifi-registry-current/flow_storage
+  
+volumes:
+  nifi_data:
+    driver: local
+  nifi_registry_data:
+    driver: local

@@ -1,0 +1,240 @@
+2025-08-06 00:45:36,625 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Group coordinator kafka:9094 (id: 2147483647 rack: null) is unavailable or invalid, will attempt rediscovery
+2025-08-06 00:45:36,738 INFO [Timer-Driven Process Thread-4] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-06 00:45:50,701 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:45:50,768 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:46:02,533 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2025-08-06 00:46:02,534 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 367.5 GB, bytes free = 92.94 GB, capacity = 460.43 GB
+2025-08-06 00:55:41,376 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Group coordinator kafka:9094 (id: 2147483647 rack: null) is unavailable or invalid, will attempt rediscovery
+2025-08-06 00:55:41,550 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Discovered group coordinator kafka:9094 (id: 2147483647 rack: null)
+2025-08-06 00:55:41,566 INFO [kafka-coordinator-heartbeat-thread | data-transformer-cg] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Member consumer-data-transformer-cg-1-8a6ed982-0128-4886-be30-83681d688fdc sending LeaveGroup request to coordinator kafka:9094 (id: 2147483647 rack: null) due to consumer poll timeout has expired. This means the time between subsequent calls to poll() was longer than the configured max.poll.interval.ms, which typically implies that the poll loop is spending too much time processing messages. You can address this either by increasing max.poll.interval.ms or by reducing the maximum size of batches returned in poll() with max.poll.records.
+2025-08-06 00:55:41,774 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Giving away all assigned partitions as lost since generation has been reset,indicating that consumer is no longer part of the group
+2025-08-06 00:55:41,818 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Lost previously assigned partitions 860907bc-e41b-45b2-af89-bab0374a6c4b-0
+2025-08-06 00:55:41,837 INFO [Timer-Driven Process Thread-1] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] (Re-)joining group
+2025-08-06 00:55:43,862 INFO [Timer-Driven Process Thread-6] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] (Re-)joining group
+2025-08-06 00:55:45,715 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:55:45,716 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:55:46,894 INFO [Timer-Driven Process Thread-9] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Successfully joined group with generation Generation{generationId=67, memberId='consumer-data-transformer-cg-1-08eaac5f-c7bd-41e1-8c01-5638ed3dc9be', protocol='range'}
+2025-08-06 00:55:46,896 INFO [Timer-Driven Process Thread-9] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Finished assignment for group at generation 67: {consumer-data-transformer-cg-1-08eaac5f-c7bd-41e1-8c01-5638ed3dc9be=Assignment(partitions=[860907bc-e41b-45b2-af89-bab0374a6c4b-0])}
+2025-08-06 00:55:46,899 INFO [Timer-Driven Process Thread-9] o.a.k.c.c.internals.AbstractCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Successfully synced group in generation Generation{generationId=67, memberId='consumer-data-transformer-cg-1-08eaac5f-c7bd-41e1-8c01-5638ed3dc9be', protocol='range'}
+2025-08-06 00:55:46,900 INFO [Timer-Driven Process Thread-9] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Notifying assignor about the new Assignment(partitions=[860907bc-e41b-45b2-af89-bab0374a6c4b-0])
+2025-08-06 00:55:46,901 INFO [Timer-Driven Process Thread-9] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Adding newly assigned partitions: 860907bc-e41b-45b2-af89-bab0374a6c4b-0
+2025-08-06 00:55:46,903 INFO [Timer-Driven Process Thread-9] o.a.k.c.c.internals.ConsumerCoordinator [Consumer clientId=consumer-data-transformer-cg-1, groupId=data-transformer-cg] Setting offset for partition 860907bc-e41b-45b2-af89-bab0374a6c4b-0 to the committed offset FetchPosition{offset=54, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[kafka:9094 (id: 0 rack: null)], epoch=0}}
+2025-08-06 00:55:50,502 ERROR [Timer-Driven Process Thread-9] o.a.nifi.groups.StandardProcessGroup Failed to synchronize StandardProcessGroup[identifier=d87bb425-0196-1000-73d0-bbc3af50c497,name=860907bc-e41b-45b2-af89-bab0374a6c4b] with Flow Registry because could not retrieve version 19 of flow with identifier 3353b581-1353-45c3-b3b2-6e3ec0266e61 in bucket cb1658a5-7459-4031-8e5c-7839ac3e2d97
+org.apache.nifi.registry.flow.FlowRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:240)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.lambda$getFlowContents$6(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.execute(StandardFlowRegistryClientNode.java:289)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.getFlowContents(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.groups.StandardProcessGroup.synchronizeWithFlowRegistry(StandardProcessGroup.java:3873)
+	at org.apache.nifi.controller.FlowController$6.run(FlowController.java:974)
+	at org.apache.nifi.engine.FlowEngine$2.run(FlowEngine.java:110)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.apache.nifi.registry.client.NiFiRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:117)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.get(JerseyFlowSnapshotClient.java:103)
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:232)
+	... 12 common frames omitted
+Caused by: javax.ws.rs.NotFoundException: HTTP 404 Not Found
+	at org.glassfish.jersey.client.JerseyInvocation.convertToException(JerseyInvocation.java:948)
+	at org.glassfish.jersey.client.JerseyInvocation.translate(JerseyInvocation.java:755)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:675)
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:697)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:691)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:691)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:674)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:422)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:318)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.lambda$get$1(JerseyFlowSnapshotClient.java:110)
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:103)
+	... 14 common frames omitted
+2025-08-06 00:56:05,716 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:56:05,717 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:56:25,714 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:56:25,715 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:56:37,546 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2025-08-06 00:56:37,547 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 369.43 GB, bytes free = 91.01 GB, capacity = 460.43 GB
+2025-08-06 00:56:45,717 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:56:45,720 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:56:50,576 ERROR [Timer-Driven Process Thread-6] o.a.nifi.groups.StandardProcessGroup Failed to synchronize StandardProcessGroup[identifier=d87bb425-0196-1000-73d0-bbc3af50c497,name=860907bc-e41b-45b2-af89-bab0374a6c4b] with Flow Registry because could not retrieve version 19 of flow with identifier 3353b581-1353-45c3-b3b2-6e3ec0266e61 in bucket cb1658a5-7459-4031-8e5c-7839ac3e2d97
+org.apache.nifi.registry.flow.FlowRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:240)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.lambda$getFlowContents$6(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.execute(StandardFlowRegistryClientNode.java:289)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.getFlowContents(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.groups.StandardProcessGroup.synchronizeWithFlowRegistry(StandardProcessGroup.java:3873)
+	at org.apache.nifi.controller.FlowController$6.run(FlowController.java:974)
+	at org.apache.nifi.engine.FlowEngine$2.run(FlowEngine.java:110)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.apache.nifi.registry.client.NiFiRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:117)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.get(JerseyFlowSnapshotClient.java:103)
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:232)
+	... 12 common frames omitted
+Caused by: javax.ws.rs.NotFoundException: HTTP 404 Not Found
+	at org.glassfish.jersey.client.JerseyInvocation.convertToException(JerseyInvocation.java:948)
+	at org.glassfish.jersey.client.JerseyInvocation.translate(JerseyInvocation.java:755)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:675)
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:697)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:691)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:691)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:674)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:422)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:318)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.lambda$get$1(JerseyFlowSnapshotClient.java:110)
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:103)
+	... 14 common frames omitted
+2025-08-06 00:56:58,170 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@67c2ff5d checkpointed with 1360 Records and 0 Swap Files in 123 milliseconds (Stop-the-world time = 56 milliseconds, Clear Edit Logs time = 45 millis), max Transaction ID 5077
+2025-08-06 00:57:05,722 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:57:05,724 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:57:25,727 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:57:25,729 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:57:37,865 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2025-08-06 00:57:37,866 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 369.43 GB, bytes free = 91 GB, capacity = 460.43 GB
+2025-08-06 00:57:45,774 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:57:45,816 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:57:50,677 ERROR [Timer-Driven Process Thread-4] o.a.nifi.groups.StandardProcessGroup Failed to synchronize StandardProcessGroup[identifier=d87bb425-0196-1000-73d0-bbc3af50c497,name=860907bc-e41b-45b2-af89-bab0374a6c4b] with Flow Registry because could not retrieve version 19 of flow with identifier 3353b581-1353-45c3-b3b2-6e3ec0266e61 in bucket cb1658a5-7459-4031-8e5c-7839ac3e2d97
+org.apache.nifi.registry.flow.FlowRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:240)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.lambda$getFlowContents$6(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.execute(StandardFlowRegistryClientNode.java:289)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.getFlowContents(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.groups.StandardProcessGroup.synchronizeWithFlowRegistry(StandardProcessGroup.java:3873)
+	at org.apache.nifi.controller.FlowController$6.run(FlowController.java:974)
+	at org.apache.nifi.engine.FlowEngine$2.run(FlowEngine.java:110)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.apache.nifi.registry.client.NiFiRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:117)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.get(JerseyFlowSnapshotClient.java:103)
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:232)
+	... 12 common frames omitted
+Caused by: javax.ws.rs.NotFoundException: HTTP 404 Not Found
+	at org.glassfish.jersey.client.JerseyInvocation.convertToException(JerseyInvocation.java:948)
+	at org.glassfish.jersey.client.JerseyInvocation.translate(JerseyInvocation.java:755)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:675)
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:697)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:691)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:691)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:674)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:422)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:318)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.lambda$get$1(JerseyFlowSnapshotClient.java:110)
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:103)
+	... 14 common frames omitted
+2025-08-06 00:58:05,819 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:58:05,836 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:58:25,787 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:58:25,795 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:58:38,164 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2025-08-06 00:58:38,165 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 368.43 GB, bytes free = 92 GB, capacity = 460.43 GB
+2025-08-06 00:58:45,822 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:58:45,823 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:58:50,722 ERROR [Timer-Driven Process Thread-1] o.a.nifi.groups.StandardProcessGroup Failed to synchronize StandardProcessGroup[identifier=d87bb425-0196-1000-73d0-bbc3af50c497,name=860907bc-e41b-45b2-af89-bab0374a6c4b] with Flow Registry because could not retrieve version 19 of flow with identifier 3353b581-1353-45c3-b3b2-6e3ec0266e61 in bucket cb1658a5-7459-4031-8e5c-7839ac3e2d97
+org.apache.nifi.registry.flow.FlowRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:240)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.lambda$getFlowContents$6(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.execute(StandardFlowRegistryClientNode.java:289)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.getFlowContents(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.groups.StandardProcessGroup.synchronizeWithFlowRegistry(StandardProcessGroup.java:3873)
+	at org.apache.nifi.controller.FlowController$6.run(FlowController.java:974)
+	at org.apache.nifi.engine.FlowEngine$2.run(FlowEngine.java:110)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.apache.nifi.registry.client.NiFiRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:117)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.get(JerseyFlowSnapshotClient.java:103)
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:232)
+	... 12 common frames omitted
+Caused by: javax.ws.rs.NotFoundException: HTTP 404 Not Found
+	at org.glassfish.jersey.client.JerseyInvocation.convertToException(JerseyInvocation.java:948)
+	at org.glassfish.jersey.client.JerseyInvocation.translate(JerseyInvocation.java:755)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:675)
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:697)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:691)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:691)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:674)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:422)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:318)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.lambda$get$1(JerseyFlowSnapshotClient.java:110)
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:103)
+	... 14 common frames omitted
+2025-08-06 00:58:58,329 INFO [Write-Ahead Local State Provider Maintenance] org.wali.MinimalLockingWriteAheadLog org.wali.MinimalLockingWriteAheadLog@67c2ff5d checkpointed with 1360 Records and 0 Swap Files in 152 milliseconds (Stop-the-world time = 75 milliseconds, Clear Edit Logs time = 54 millis), max Transaction ID 5077
+2025-08-06 00:59:05,824 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:59:05,838 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:59:25,843 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:59:25,845 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:59:38,521 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Successfully deleted 0 files (0 bytes) from archive
+2025-08-06 00:59:38,521 INFO [Cleanup Archive for default] o.a.n.c.repository.FileSystemRepository Archive cleanup completed for container default; will now allow writing to this container. Bytes used = 368.46 GB, bytes free = 91.97 GB, capacity = 460.43 GB
+2025-08-06 00:59:45,847 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Initiating checkpoint of FlowFile Repository
+2025-08-06 00:59:45,848 INFO [pool-7-thread-1] o.a.n.c.r.WriteAheadFlowFileRepository Successfully checkpointed FlowFile Repository with 0 records in 0 milliseconds
+2025-08-06 00:59:50,816 ERROR [Timer-Driven Process Thread-8] o.a.nifi.groups.StandardProcessGroup Failed to synchronize StandardProcessGroup[identifier=d87bb425-0196-1000-73d0-bbc3af50c497,name=860907bc-e41b-45b2-af89-bab0374a6c4b] with Flow Registry because could not retrieve version 19 of flow with identifier 3353b581-1353-45c3-b3b2-6e3ec0266e61 in bucket cb1658a5-7459-4031-8e5c-7839ac3e2d97
+org.apache.nifi.registry.flow.FlowRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:240)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.lambda$getFlowContents$6(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.execute(StandardFlowRegistryClientNode.java:289)
+	at org.apache.nifi.registry.flow.StandardFlowRegistryClientNode.getFlowContents(StandardFlowRegistryClientNode.java:223)
+	at org.apache.nifi.groups.StandardProcessGroup.synchronizeWithFlowRegistry(StandardProcessGroup.java:3873)
+	at org.apache.nifi.controller.FlowController$6.run(FlowController.java:974)
+	at org.apache.nifi.engine.FlowEngine$2.run(FlowEngine.java:110)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+	at java.base/java.util.concurrent.FutureTask.runAndReset(Unknown Source)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+Caused by: org.apache.nifi.registry.client.NiFiRegistryException: Error retrieving flow snapshot: The specified versioned flow snapshot does not exist for this flow.
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:117)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.get(JerseyFlowSnapshotClient.java:103)
+	at org.apache.nifi.registry.flow.NifiRegistryFlowRegistryClient.getFlowContents(NifiRegistryFlowRegistryClient.java:232)
+	... 12 common frames omitted
+Caused by: javax.ws.rs.NotFoundException: HTTP 404 Not Found
+	at org.glassfish.jersey.client.JerseyInvocation.convertToException(JerseyInvocation.java:948)
+	at org.glassfish.jersey.client.JerseyInvocation.translate(JerseyInvocation.java:755)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$invoke$1(JerseyInvocation.java:675)
+	at org.glassfish.jersey.client.JerseyInvocation.call(JerseyInvocation.java:697)
+	at org.glassfish.jersey.client.JerseyInvocation.lambda$runInScope$3(JerseyInvocation.java:691)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:292)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:274)
+	at org.glassfish.jersey.internal.Errors.process(Errors.java:205)
+	at org.glassfish.jersey.process.internal.RequestScope.runInScope(RequestScope.java:390)
+	at org.glassfish.jersey.client.JerseyInvocation.runInScope(JerseyInvocation.java:691)
+	at org.glassfish.jersey.client.JerseyInvocation.invoke(JerseyInvocation.java:674)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.method(JerseyInvocation.java:422)
+	at org.glassfish.jersey.client.JerseyInvocation$Builder.get(JerseyInvocation.java:318)
+	at org.apache.nifi.registry.client.impl.JerseyFlowSnapshotClient.lambda$get$1(JerseyFlowSnapshotClient.java:110)
+	at org.apache.nifi.registry.client.impl.AbstractJerseyClient.executeAction(AbstractJerseyClient.java:103)
+	... 14 common frames omitted
