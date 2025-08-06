@@ -1,0 +1,36 @@
+version: "3.8"
+services:
+  mongodb:
+    image: mongo:5
+    container_name: mongodb_single_replica
+    ports:
+      - "27017:27017"
+    command: mongod --replSet rs0 --bind_ip_all
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test: echo "try { rs.status() } catch (err) { printjson(err); } " | mongo --host localhost:27017 || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: always
+
+  mongodb_init:
+    image: mongo:5
+    container_name: mongodb_init_replica
+    depends_on:
+      - mongodb
+    command: >
+      bash -c "
+      until mongo --host mongodb:27017 --eval 'printjson(db.serverStatus())'; do
+        echo 'Waiting for MongoDB to be ready...'
+        sleep 2
+      done;
+      echo 'Initiating replica set...';
+      mongo --host mongodb:27017 --eval 'rs.initiate({_id: \"rs0\", members: [{_id: 0, host: \"mongodb:27017\"}]})';
+      mongo --host mongodb:27017 --eval 'use notification_service && db.createUser({ user: \"notification_user\", pwd: \"p@ssw0rd\", roles: [{ role: \"readWrite\", db: \"notification_service\" }] })';
+      "
+    restart: "no"
+
+volumes:
+  mongodb_data:
