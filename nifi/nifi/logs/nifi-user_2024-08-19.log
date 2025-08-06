@@ -1,4 +1,0 @@
-2024-08-19 01:16:37,990 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Initializing Authorizer
-2024-08-19 01:16:38,137 INFO [main] o.a.n.a.FileUserGroupProvider Users/Groups file loaded at Mon Aug 19 01:16:38 UTC 2024
-2024-08-19 01:16:38,411 INFO [main] o.a.n.a.FileAccessPolicyProvider Authorizations file loaded at Mon Aug 19 01:16:38 UTC 2024
-2024-08-19 01:16:38,413 INFO [main] o.a.n.a.single.user.SingleUserAuthorizer Configuring Authorizer
