@@ -1,0 +1,15 @@
+version: "3"
+
+services:
+  starrocks-all-in-one:
+    image: starrocks/allin1-ubuntu:latest
+    ports:
+      - "9030:9030"
+      - "8030:8030"
+      - "8040:8040"
+
+    volumes:
+      - starrocks_data:/data/deploy/starrocks
+
+volumes:
+  starrocks_data:
