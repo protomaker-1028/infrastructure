@@ -12,7 +12,7 @@ services:
       - SINGLE_USER_CREDENTIALS_USERNAME=admin
       - SINGLE_USER_CREDENTIALS_PASSWORD=Varadise888*
       - NIFI_WEB_HTTPS_PORT=8443
-      - NIFI_WEB_HTTPS_HOST=prototyper-server
+      - NIFI_WEB_PROXY_HOST=prototyper-server
     volumes:
       # sudo mkdir nifi && sudo chown -R 1000:1000 nifi
       - nifi_data:/opt/nifi/nifi-current
