@@ -1,26 +1,20 @@
-version: '3.0'
+version: "3.0"
 services:
   thingsboard:
     restart: always
-    image: "thingsboard/tb-postgres:3.6.0"
+    image: "thingsboard/tb-node:4.1.0"
+    container_name: thingsboard
     ports:
-      - "9095:9090"
-      - "1883:1883"
+      - "9095:8080"
       - "7070:7070"
+      - "1883:1883"
+      - "8883:8883"
       - "5683-5688:5683-5688/udp"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "10"
     environment:
-      DEFAULT_STATE_CHECK_INTERVAL: "5"
-      TB_QUEUE_TYPE: in-memory
-      TB_QUEUE_KAFKA_CORE_TOPIC_PROPERTIES: "retention.ms:172800000;segment.bytes:52428800;retention.bytes:1048576000;partitions:1;min.insync.replicas:1"
+      TB_SERVICE_ID: tb-ce-node
       SPRING_DATASOURCE_URL: ${TB_SPRING_DATASOURCE_URL}
-      SPRING_DATASOURCE_USERNAME: ${TB_SPRING_DATASOURCE_USERNAME}
-      SPRING_DATASOURCE_PASSWORD: ${TB_SPRING_DATASOURCE_PASSWORD}
-    volumes:
-      - tb_data:/data
-      - tb_logs:/var/log/thingsboard
-      # - ./thingsboard.yml:/usr/share/thingsboard/conf/thingsboard.yml
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
-volumes:
-  tb_data:
-  tb_logs:
