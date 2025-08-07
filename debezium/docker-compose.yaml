@@ -18,3 +18,5 @@ services:
       - CONNECT_ACCESS_CONTROL_ALLOW_ORIGIN=*
       - CONNECT_ACCESS_CONTROL_ALLOW_METHODS=GET,POST,PUT,DELETE
       - CONNECT_ACCESS_CONTROL_ALLOW_HEADERS=origin,content-type,accept,authorization
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
