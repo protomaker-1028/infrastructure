@@ -15,8 +15,8 @@ services:
       - NIFI_WEB_PROXY_HOST=prototyper-server,prototyper-server:8443
     volumes:
       # sudo mkdir nifi && sudo chown -R 1000:1000 nifi
-      - "./postgresql-42.6.0.jar:/opt/nifi/nifi-current/lib/postgresql-42.6.0.jar" 
-      - "./mysql-connector-java-8.0.30.jar:/opt/nifi/nifi-current/lib/mysql-connector-java-8.0.30.jar" 
+      - "./postgresql-42.6.0.jar:/opt/lib/postgresql-42.6.0.jar" 
+      - "./mysql-connector-java-8.0.30.jar:/opt/lib/mysql-connector-java-8.0.30.jar" 
       - nifi_data_database_repository:/opt/nifi/nifi-current/database_repository
       - nifi_data_flowfile_repository:/opt/nifi/nifi-current/flowfile_repository
       - nifi_data_content_repository:/opt/nifi/nifi-current/content_repository
