@@ -16,8 +16,8 @@ services:
     volumes:
       # sudo mkdir nifi && sudo chown -R 1000:1000 nifi
       - nifi_data:/opt/nifi/nifi-current
-      - "./postgresql-42.6.0.jar:/lib/postgresql-42.6.0.jar" 
-      - "./mysql-connector-java-8.0.30.jar:/lib/mysql-connector-java-8.0.30.jar" 
+      - "./postgresql-42.6.0.jar:/opt/nifi/nifi-current/lib/postgresql-42.6.0.jar" 
+      - "./mysql-connector-java-8.0.30.jar:/opt/nifi/nifi-current/lib/mysql-connector-java-8.0.30.jar" 
     extra_hosts:
       - "host.docker.internal:host-gateway"
 
