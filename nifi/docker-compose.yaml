@@ -14,14 +14,14 @@ services:
       - NIFI_WEB_HTTPS_PORT=8443
       - NIFI_WEB_PROXY_HOST=prototyper-server,prototyper-server:8443
     volumes:
-      # sudo mkdir nifi && sudo chown -R 1000:1000 nifi
       - nifi_data_database_repository:/opt/nifi/nifi-current/database_repository
       - nifi_data_flowfile_repository:/opt/nifi/nifi-current/flowfile_repository
       - nifi_data_content_repository:/opt/nifi/nifi-current/content_repository
       - nifi_data_provenance_repository:/opt/nifi/nifi-current/provenance_repository
       - nifi_data_state:/opt/nifi/nifi-current/state
       - nifi_data_logs:/opt/nifi/nifi-current/logs
-      - ./nifi-extensions:/opt/nifi/nifi-current/lib
+      # sudo chown -R 1000:1000 nifi-extensions
+      - ./nifi-extensions:/opt/nifi/nifi-current/nifi-extensions
     extra_hosts:
       - "host.docker.internal:host-gateway"
 
