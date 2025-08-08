@@ -6,3 +6,5 @@ postgres/data
 
 */nifi
 */nifi_registry
+
+*/debezium-ui

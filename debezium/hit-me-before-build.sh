@@ -1,0 +1,1 @@
+rm -rf debezium-ui && git clone https://github.com/debezium/debezium-ui 
