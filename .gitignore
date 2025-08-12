@@ -8,3 +8,5 @@ postgres/data
 */nifi_registry
 
 */debezium-ui
+
+vault.hcl
