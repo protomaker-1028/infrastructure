@@ -5,8 +5,8 @@ services:
     image: bitnami/keycloak:latest
     environment:
       - KEYCLOAK_USERNAME=admin
-      - KEYCLOAK_PASSWORD=admin
-      - KEYCLOAK_DATABASE_TYPE=1234
+      - KEYCLOAK_PASSWORD=1234
+      - KEYCLOAK_DATABASE_TYPE=postgres
       - KEYCLOAK_DATABASE_HOST=ec2-dev.protomakers.io
       - KEYCLOAK_DATABASE_PORT=5432
       - KEYCLOAK_DATABASE_NAME=keycloak
