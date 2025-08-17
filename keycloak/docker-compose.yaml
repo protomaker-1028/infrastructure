@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  keycloak:
+    image: bitnami/keycloak:latest
+    environment:
+      - KEYCLOAK_USERNAME=admin
+      - KEYCLOAK_PASSWORD=admin
+      - KEYCLOAK_DATABASE_TYPE=1234
+      - KEYCLOAK_DATABASE_HOST=ec2-dev.protomakers.io
+      - KEYCLOAK_DATABASE_PORT=5432
+      - KEYCLOAK_DATABASE_NAME=keycloak
+      - KEYCLOAK_DATABASE_USER=postgres
+      - KEYCLOAK_DATABASE_PASSWORD=9h#n9XwPEqf!TC3TAYfJ
+    ports:
+      - "8080:8080"
+    restart: always
