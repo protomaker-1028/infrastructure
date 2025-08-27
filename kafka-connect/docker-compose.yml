@@ -5,7 +5,7 @@ services:
     hostname: kafka-connect
     container_name: keycloak-connect
     ports:
-      - "8083:8083"
+      - "8086:8083"
     environment:
       CONNECT_BOOTSTRAP_SERVERS: host.docker.internal:9092
       CONNECT_REST_ADVERTISED_HOST_NAME: kafka-connect
