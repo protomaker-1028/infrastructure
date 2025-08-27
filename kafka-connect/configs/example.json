@@ -1,0 +1,45 @@
+{
+  "name": "keycloak-events-enriched-connector",
+  "config": {
+    "connector.class": "io.confluent.connect.jdbc.JdbcSourceConnector",
+
+    "connection.url": "jdbc:postgresql://postgres:5432/keycloak",
+    "connection.user": "keycloak_reader",
+    "connection.password": "keycloak_reader_password",
+    "connection.attempts": "3",
+    "connection.backoff.ms": "10000",
+
+    "mode": "bulk",
+    "validate.non.null": false,
+
+    "query": "SELECT CONCAT('event_', e.id) as id, e.id as eventId, 'USER' as objectType, MAX(CASE WHEN ua.name = 'profile-id' THEN ua.value END) as objectId, MAX(CASE WHEN ua.name = 'profile-id' THEN ua.value END) as userId, e.type as templateCode, e.event_time as time FROM event_entity e LEFT JOIN user_attribute ua ON e.user_id = ua.user_id AND ua.name = 'profile-id' WHERE e.type IN ('LOGIN', 'LOGOUT', 'LOGIN_ERROR') AND ua.value IS NOT NULL AND e.event_time >= (EXTRACT(EPOCH FROM NOW() - INTERVAL '15 seconds') * 1000) GROUP BY e.id, e.type, e.event_time ORDER BY e.event_time ASC",
+
+    "poll.interval.ms": "10000",
+    "batch.max.rows": "500",
+    "query.timeout.ms": "30000",
+    "tasks.max": "1",
+
+    "topic.prefix": "keycloak.events.",
+    "auto.create.topics.enable": "true",
+    "table.whitelist": "query",
+
+    "transforms": "createKey",
+    "transforms.createKey.type": "org.apache.kafka.connect.transforms.ValueToKey",
+    "transforms.createKey.fields": "id",
+
+    "numeric.precision.mapping": true,
+    "dialect.name": "PostgreSqlDatabaseDialect",
+    "quote.sql.identifiers": "always",
+
+    "errors.tolerance": "all",
+    "errors.log.enable": true,
+    "errors.log.include.messages": true,
+    "errors.deadletterqueue.topic.name": "keycloak.events.dlq",
+    "errors.deadletterqueue.topic.replication.factor": 1,
+
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": false,
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": false
+  }
+}
