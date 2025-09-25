@@ -11,8 +11,6 @@ services:
     ports:
       - "3200" # tempo
       - "4317" # otlp grpc
-    depends_on:
-      - init
 
   # Generate fake traces...
   k6-tracing:
