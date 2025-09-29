@@ -1,0 +1,25 @@
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: localhost:4317
+      http:
+        endpoint: localhost:4318
+
+exporters:
+  debug:
+    verbosity: detailed
+  otlp:
+    endpoint: host.docker.internal:4317
+    tls:
+      insecure: true
+service:
+  pipelines:
+    traces:
+      receivers: [otlp, debug]
+      processors: []
+      exporters: [otlp, debug]
+    metrics:
+      receivers: [otlp, debug]
+      processors: []
+      exporters: [otlp, debug]
