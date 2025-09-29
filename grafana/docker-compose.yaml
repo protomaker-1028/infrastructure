@@ -27,6 +27,8 @@ services:
     command: [ "--config=/etc/otel-collector.yaml" ]
     volumes:
       - ./otel-collector.yaml:/etc/otel-collector.yaml:ro,z
+    depends_on:
+      - tempo
 
   prometheus:
     container_name: prometheus
