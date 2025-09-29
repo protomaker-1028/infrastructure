@@ -16,10 +16,10 @@ exporters:
 service:
   pipelines:
     traces:
-      receivers: [otlp, debug]
+      receivers: [otlp]
       processors: []
       exporters: [otlp, debug]
     metrics:
-      receivers: [otlp, debug]
+      receivers: [otlp]
       processors: []
       exporters: [otlp, debug]
