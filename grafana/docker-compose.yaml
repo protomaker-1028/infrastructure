@@ -29,6 +29,9 @@ services:
       - ./otel-collector.yaml:/etc/otel-collector.yaml:ro,z
     depends_on:
       - tempo
+    ports:
+      - "4317:4317"
+      - "4318:4318"
 
   prometheus:
     container_name: prometheus
