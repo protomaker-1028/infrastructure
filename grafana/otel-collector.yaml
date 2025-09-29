@@ -1,8 +1,8 @@
 receivers:
   otlp:
     protocols:
-      grpc:
-      http:
+      grpc: localhost:4317
+      http: localhost:4318
 exporters:
   otlp:
     endpoint: tempo:4317
