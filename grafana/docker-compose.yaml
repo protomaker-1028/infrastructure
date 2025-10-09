@@ -9,7 +9,7 @@ services:
     volumes:
       - ./tempo.yaml:/etc/tempo.yaml:ro,z
     ports:
-      - "3200" # tempo
+      - "3200:3200" # tempo
       - "4317" # otlp grpc
 
   # Generate fake traces...
@@ -31,8 +31,13 @@ services:
     depends_on:
       - tempo
     ports:
-      - "4317:4317"
-      - "4318:4318"
+      - 1888:1888 # pprof extension
+      - 8888:8888 # Prometheus metrics exposed by the Collector
+      - 8889:8889 # Prometheus exporter metrics
+      - 13133:13133 # health_check extension
+      - 4317:4317 # OTLP gRPC receiver
+      - 4318:4318 # OTLP http receiver
+      - 55679:55679 # zpages extension
 
   prometheus:
     container_name: prometheus
