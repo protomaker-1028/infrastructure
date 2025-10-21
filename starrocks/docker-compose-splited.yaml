@@ -1,31 +1,24 @@
 version: "3.8"
 services:
-  starrocks-fe:
-    image: starrocks/fe-ubuntu:latest # Or a specific version
-    container_name: starrocks-fe
-    ports:
-      - "8030:8030" # HTTP port
-      - "9020:9020" # Thrift server port
-      - "9030:9030" # MySQL client port
+  starrocks-dev:
+    image: starrocks/dev-env-ubuntu:latest
+    container_name: starrocks-dev-env
+    volumes:
+      - ./starrocks:/starrocks # Mount current directory (StarRocks source)
+      - ~/.m2:/root/.m2 # Mount Maven repository for caching dependencies
+    working_dir: /starrocks
     environment:
-      - FE_ID=1
-      - FE_MASTER_NODE=starrocks-fe:9020 # Or the IP address if not using service names
-    networks:
-      - starrocks-net
-
-  starrocks-be:
-    image: starrocks/be-ubuntu:latest # Or a specific version
-    container_name: starrocks-be
-    ports:
-      - "8040:8040" # BE HTTP port
-    environment:
-      - BE_ID=1
-      - FE_MASTER_NODE=starrocks-fe:9020 # Connects to the FE
-    networks:
-      - starrocks-net
-    depends_on:
-      - starrocks-fe
-
-networks:
-  starrocks-net:
-    driver: bridge
+      - JAVA_HOME=/lib/jvm/default-java
+      - STARROCKS_LINKER=lld
+      - STARROCKS_THIRDPARTY=/var/local/thirdparty
+      - STARLET_INSTALL_DIR=/var/local/thirdparty/installed/starlet
+      - UID=${UID} # Pass local user ID for file permissions
+      - GID=${GID} # Pass local group ID for file permissions
+    # Optional: Resource limits for the container
+    # deploy:
+    #   resources:
+    #     limits:
+    #       cpus: '8'
+    #       memory: 16G
+    tty: true # Keep container running and allow interaction
+    stdin_open: true # Allow interactive shell
