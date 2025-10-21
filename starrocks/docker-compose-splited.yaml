@@ -1,23 +1,15 @@
-version: '3.8'
-
+version: "3.8"
 services:
   starrocks-fe:
-    image: starrocks/fe-ubuntu:latest # Or a specific version, e.g., 3.1.0
+    image: starrocks/fe-ubuntu:latest # Or a specific version
     container_name: starrocks-fe
     ports:
-      - "8030:8030" # HTTP UI port
-      - "9030:9030" # MySQL protocol port
+      - "8030:8030" # HTTP port
+      - "9020:9020" # Thrift server port
+      - "9030:9030" # MySQL client port
     environment:
-      - FE_NAME=starrocks-fe # Optional: Set a name for the FE
-      - FE_ADDR=starrocks-fe # Hostname for the FE
-      - FE_PORT=9030 # MySQL protocol port for FE
-    volumes:
-      - ./fe-meta:/opt/starrocks/fe/meta # Persistent storage for FE metadata
-    healthcheck:
-      test: ["CMD", "mysql", "-h", "127.0.0.1", "-P", "9030", "-u", "root", "-e", "select 1;"]
-      interval: 10s
-      timeout: 5s
-      retries: 5
+      - FE_ID=1
+      - FE_MASTER_NODE=starrocks-fe:9020 # Or the IP address if not using service names
     networks:
       - starrocks-net
 
@@ -27,16 +19,12 @@ services:
     ports:
       - "8040:8040" # BE HTTP port
     environment:
-      - BE_NAME=starrocks-be # Optional: Set a name for the BE
-      - FE_ADDR=starrocks-fe # Connect to the FE service
-      - BE_ADDR=starrocks-be # Hostname for the BE
-    volumes:
-      - ./be-storage:/opt/starrocks/be/storage # Persistent storage for BE data
-    depends_on:
-      starrocks-fe:
-        condition: service_healthy
+      - BE_ID=1
+      - FE_MASTER_NODE=starrocks-fe:9020 # Connects to the FE
     networks:
       - starrocks-net
+    depends_on:
+      - starrocks-fe
 
 networks:
   starrocks-net:
