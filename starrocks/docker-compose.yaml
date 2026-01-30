@@ -2,7 +2,7 @@ version: "3"
 
 services:
   starrocks-all-in-one:
-    image: starrocks/allin1-ubuntu:3.5-latest
+    image: starrocks/allin1-ubuntu:3.5.12
     ports:
       - "9030:9030"
       - "8030:8030"
