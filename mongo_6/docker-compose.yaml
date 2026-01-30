@@ -1,0 +1,55 @@
+version: "3.8"
+services:
+  mongodb:
+    image: mongo:7
+    container_name: mongodb_single_replica
+    ports:
+      - "27017:27017"
+    command: mongod --replSet rs0 --bind_ip_all
+    volumes:
+      - mongodb_data:/data/db
+    healthcheck:
+      test: mongosh --eval "db.adminCommand('ping')" || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: always
+  
+  mongodb_init:
+    image: mongo:7
+    container_name: mongodb_init_replica
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    command: >
+      bash -c "
+      echo 'Waiting for MongoDB to be ready...';
+      sleep 5;
+      echo 'Initiating replica set...';
+      mongosh --host mongodb:27017 --eval 'rs.initiate({_id: \"rs0\", members: [{_id: 0, host: \"mongodb:27017\"}]})' || echo 'Replica set already initialized';
+      sleep 3;
+      echo 'Creating user...';
+      mongosh --host mongodb:27017 --eval 'use notification_service' --eval 'db.createUser({ user: \"notification_user\", pwd: \"p@ssw0rd\", roles: [{ role: \"readWrite\", db: \"notification_service\" }] })' || echo 'User already exists';
+      echo 'Initialization complete';
+      "
+    restart: "no"
+  
+  mongodb-bi-connector:
+    platform: linux/amd64
+    build:
+      context: ./mongo-BI # The directory containing the Dockerfile (build context)
+      dockerfile: Dockerfile # The name of the Dockerfile, if not the default name
+    ports:
+      - "3307:3307"
+    environment:
+      MONGODB_HOST: mongodb # Links to the 'mongodb' service name
+      MONGODB_PORT: 27017
+    # Depends on the mongodb service to start first
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      mongodb_init:
+        condition: service_completed_successfully
+
+volumes:
+  mongodb_data:
