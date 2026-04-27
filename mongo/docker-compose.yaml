@@ -3,6 +3,14 @@ services:
   mongodb:
     image: mongo:5
     container_name: mongodb_single_replica
+    deploy:
+      resources:
+        limits:
+          cpus: '0.50'        # Max 50% of a single CPU core
+          memory: 2G       # Max 2GB RAM
+        reservations:
+          cpus: '0.25'        # Guarantees 25% of a CPU core
+          memory: 1G       # Guarantees 1GB RAM
     ports:
       - "27017:27017"
     command: mongod --replSet rs0 --bind_ip_all
