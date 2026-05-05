@@ -1,0 +1,14 @@
+{
+  "identities": [
+    {
+      "name": "file-service",
+      "credentials": [
+        {
+          "accessKey": "5pRDAv4D1jh98KR0hCE8",
+          "secretKey": "5oBee3JPWmqdTnrfm6ep"
+        }
+      ],
+      "actions": ["Read", "Write", "List", "Tagging", "Admin"]
+    }
+  ]
+}
