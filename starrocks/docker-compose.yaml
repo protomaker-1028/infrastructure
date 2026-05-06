@@ -3,6 +3,14 @@ version: "3"
 services:
   starrocks-all-in-one:
     image: starrocks/allin1-ubuntu:3.5.12
+    deploy:
+      resources:
+        limits:
+          cpus: '0.1'        # Max 10% of a single CPU core
+          memory: 2G       # Max 2GB RAM
+        reservations:
+          cpus: '0.1'        # Guarantees 10% of a CPU core
+          memory: 1G       # Guarantees 1GB RAM
     ports:
       - "9030:9030"
       - "8030:8030"
