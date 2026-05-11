@@ -3,7 +3,7 @@ apiVersion: cilium.io/v2
 kind: CiliumNetworkPolicy
 metadata:
   name: allow-web-traffic
-  namespace: production
+  namespace: development
 spec:
   endpointSelector:
     matchLabels:
